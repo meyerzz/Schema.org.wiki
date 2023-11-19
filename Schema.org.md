@@ -1,1 +1,1 @@
-https://www.paypal.com/webapps/hermes?flow=1-P&ulReturn=true&token=EC-6YM15190KY9512702&ssrt=1700377209046&rcache=1&useraction=PAY&cookieBannerVariant=hidden&country.x=ZA&locale.x=en_US&ulToast=add3
+https://www.paypal.com
